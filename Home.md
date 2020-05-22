@@ -3,7 +3,7 @@ Virtual-Life es un juego de rol en el que el usuario comenzará siendo un bebé,
 **Funcionamiento del juego:**
 Al iniciar el juego el usuario se encontrará con un menú que tiene cuatro opciones.
 
-https://github.com/aigora/twQ103_1920-twq103-virtual-life/blob/master/images/Menu%20principal.png
+![](https://github.com/aigora/twQ103_1920-twq103-virtual-life/blob/master/images/Menu%20principal.png)
 
 La primera opción es la de iniciar sesión para jugar, si el jugador escoge esta opción deberá contar con una cuenta creada con anterioridad. El programa le pedirá el nombre de usuario y la contraseña , en caso de que coincidan con uno ya existente comenzará el juego. Si no hay coincidencias, el programa repetirá la pregunta del nombre de usuario.
 
