@@ -89,7 +89,7 @@ Finalmente, el case ‘d’ imprimirá “Vuelve pronto” y acabará la ejecuci
 case 'd':printf("Vuelve pronto\n");
 	break;
 ```
-Si el usuario ha introducido la opción a o la opción b, un condicional del tipo if, hará que se entre al conjunto de preguntas.
+Si el usuario ha introducido la opción 'a' o la opción 'b', un condicional del tipo if, hará que se entre al conjunto de preguntas.
 
 Cada pregunta está englobada en un do-while particular, para así evitar las mismas problemáticas que con el menú. Asimismo cada pregunta pedirá que el usuario introduzca una opción a b o c que se guardará en la variable `char decision`. Cada respuesta tiene asignados unos puntos de vida, guardados en la variable `int puntosVida`.
 
@@ -118,7 +118,7 @@ if(CargarRanking(resultados,&nfinal)==0){
 		//Ordenar el vector
 		
 ```
-en el caso de que este fichero exista y se haya abierto correctamente, un bucle for ordenará los datos del vector estructuras de mayor a menor.
+En el caso de que este fichero exista y se haya abierto correctamente, un bucle for ordenará los datos del vector estructuras de mayor a menor.
 ```
 for(i=0;i<nfinal-1;i++){
 	for(j=i+1;j<nfinal;j++){
@@ -139,4 +139,4 @@ for(i=0;i<5;i++){
 ```
 
 **3.-Diagrama de flujo**
-
+![](https://github.com/aigora/twQ103_1920-twq103-virtual-life/blob/master/images/diagrama%20de%20flujo.png)
